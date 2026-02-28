@@ -1,0 +1,74 @@
+/*.card .product{
+height: 85%;
+padding: 20px;
+display: flex;
+flex-direction: column;
+position: relative;
+cursor: pointer;
+transform-style: preserve-3d;
+}
+.product .number{
+font-size: 80px;
+line-height: 80px;
+font-style: italic;
+opacity: 0.25;
+
+}
+.product .sneakers{
+font-size: 35px;
+line-height: 35px;
+font-style: italic;
+opacity: 0.7;
+
+}
+.product img{
+    height: 280px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform:translate3d(-35px, -45px, 0);
+    pointer-events: none;
+}*/
+
+*{
+    padding: 0px;
+    margin: 0;
+    justify-content: center;
+}
+.text-section{
+    text-align: center;
+    font-size: 85px;
+
+}
+
+.text-section .name{
+    font-style: italic;
+}
+
+.text-section .price{
+     font-size: 25px !important;
+     color: gray;
+
+}
+.image{
+    text-align: center;
+}
+img{
+    justify-content: center;
+    width: 250px;
+    height: 250px;
+    transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+
+}
+.button{
+    text-align: center;
+    padding: 8px;
+    margin: 4px;
+    color: white;
+    font-size: 12px;
+    border: 1px solid;
+}
+.button :hover{
+    background-color: red;
+
+}
